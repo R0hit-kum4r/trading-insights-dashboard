@@ -125,7 +125,7 @@ def load_yf(ticker, period, interval):
 @st.cache_data
 def load_csv(file):
     try:
-        df = pd.read_csv(file, parse_dates=True, infer_datetime_format=True)
+        df = pd.read_csv(file, parse_dates=True)
         # common date column names
         if 'Date' in df.columns:
             df = df.set_index('Date')
